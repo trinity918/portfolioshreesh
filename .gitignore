@@ -1,0 +1,5 @@
+dist/
+.qa/
+.vercel/
+node_modules/
+*.zip
